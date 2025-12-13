@@ -21,7 +21,7 @@ adminRouter.put('/course', (req,res) => {
       message : "this is route for changing the course"
     })
 })
-
+//th remember
 adminRouter.get('/course/bulk', (req,res) => {
     res.send({
       message : "this is the endpoint for getting all the courses"
